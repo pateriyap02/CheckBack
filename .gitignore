@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+credentials*
+*.rtf
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+.venv/
+data/
+!data/.gitkeep
+.DS_Store
