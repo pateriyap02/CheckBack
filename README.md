@@ -1,5 +1,23 @@
 # CheckBack
 
+## Quick Start
+
+Requires Python 3.12 (with [uv](https://docs.astral.sh/uv/)) and Node 22+.
+
+```bash
+git clone https://github.com/pateriyap02/CheckBack
+cd CheckBack
+uv venv --python 3.12
+uv pip install -r requirements.lock
+npm ci
+npm run build
+.venv/bin/python -m uvicorn server:app --host 127.0.0.1 --port 8765 --no-access-log
+```
+
+Then open http://127.0.0.1:8765 in your browser. On macOS you can instead double-click **Open CheckBack.command** after building.
+
+For Angel One broker data, copy `.env.example` to `.env` and fill in your own `ANGELONE_API_KEY`, `ANGELONE_USER_ID`, and `ANGELONE_PIN`. Never commit `.env`.
+
 Double-click **Open CheckBack.command** in Finder to start the app at http://127.0.0.1:8765. Leave its Terminal window open. Control-C stops a server started by this launcher. Strategies and server snapshots stay in this folder under data/. No live orders are supported.
 
 ## Workflow
